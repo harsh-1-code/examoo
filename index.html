@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Examoo · Govt exams for final-year B.Tech</title>
+  <meta name="description" content="Every government exam a final-year B.Tech student can apply for, with eligibility, timeline and official links." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#top" aria-label="Examoo home">examoo<span class="dot">.</span></a>
+    <nav class="nav">
+      <a href="#exams">Exams</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#about">About</a>
+      <button id="theme" class="ghost" type="button" aria-label="Toggle dark mode">Dark</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <span class="tag">Final-year B.Tech · Govt exams</span>
+      <h1>Which govt exams can you <mark>apply for</mark> right now?</h1>
+      <p class="lede">Every major central exam a final-year engineering student can take, with eligibility, dates and the official link. Built for 2026-27 cycles. Checked on <span id="asOn"></span>.</p>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section class="controls" id="exams" aria-label="Find exams">
+      <input id="search" type="search" placeholder="Search: GATE, UPSC, bank, railway…" aria-label="Search exams" />
+      <div class="chips" id="catChips" role="group" aria-label="Category"></div>
+      <div class="chips" id="statusChips" role="group" aria-label="Status"></div>
+      <label class="toggle"><input id="fyOnly" type="checkbox" /> Only exams I can apply for as a final-year student</label>
+      <p class="count" id="count"></p>
+    </section>
+
+    <section class="grid" id="grid" aria-live="polite"></section>
+
+    <section class="timeline-wrap" id="timeline">
+      <h2><span class="yellow">Timeline</span></h2>
+      <p class="muted">All dates from the list above, in order. Dashed lines are tentative or expected dates.</p>
+      <ol class="timeline" id="timelineList"></ol>
+    </section>
+
+    <section class="about" id="about">
+      <h2>How to read this</h2>
+      <ul>
+        <li><b>Final-year: yes</b> means the exam allows you to apply before your degree is complete.</li>
+        <li><b>Conditional</b> means you can apply, but you must prove the degree by a deadline in the notice.</li>
+        <li><b>Final-year: no</b> means the degree must already be complete, or the rules exclude B.Tech.</li>
+        <li>Dates come from public sources that often disagree. Always confirm on the official link before you apply.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Examoo is a student guide, not an official site. Not affiliated with UPSC, SSC, IITs, banks or any government body.
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
